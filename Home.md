@@ -8,4 +8,4 @@ Ngoài ra để đảm bảo tính thẩm mỹ cao, nhà sản xuất kính còn
 
 Nhiều tòa nhà cao ốc đã sử dụng loại kính này, chủ yếu là hàng sản xuất trong nước và được nhập khẩu chủ yếu ở Nhật Bản, Malaysia, Hàn Quốc..
 
-![Kính cường lực xanh lá](http://lclglass.com/data/assets/Kinh%20phan%20quang%20xanh%20la.jpg)
+![](http://lclglass.com/data/assets/Kinh%20phan%20quang%20xanh%20la.jpg)
