@@ -10,4 +10,12 @@ Những vị trí đặt kính cách âm: phòng ngủ, cửa sổ và cửa ch�
 
 Đặc tính kỹ thuật: nhiều tấm kính ghép lại và được hút chân không và được dán keo silicon
 
+Loại kính tương tự: [kính hộp cách âm cách nhiệt](http://lclglass.com/kinh-hop-cach-am-cach-nhiet.html)
+
+Nhà sản xuất: trong nước có LCLglass và nhập khẩu
+
+Địa phương sử dụng nhiều nhất: Hà Nội và Thành phố Hồ Chí Minh
+
+Bảo hành và bảo trì: 5 năm và lâu hơn
+
 Xem thêm về [kính đúc hoa văn](http://lclglass.com/kinh-duc-hoa-van-lclglass.html)...
