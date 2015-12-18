@@ -8,5 +8,7 @@ Ngoài ra để đảm bảo tính thẩm mỹ cao, nhà sản xuất kính còn
 
 Nhiều tòa nhà cao ốc đã sử dụng loại kính này, chủ yếu là hàng sản xuất trong nước và được nhập khẩu chủ yếu ở Nhật Bản, Malaysia, Hàn Quốc..
 
-![](http://lclglass.com/data/assets/kinh-mau%203.jpg)
+Đây là một loại [kính an toàn](http://lclglass.com/kinh-an-toan.html) được sử dụng trong nhiều năm, tuy nhiên để gia tăng độ an toàn, nhiều chủ nhà sử dụng kính cường lực 2, 3 lớp.
+
+Những vị trí lắp đặt kính cường lực trong ngôi nhà: cử sổ, cửa chính, cầu thang, giếng trời. Có thể sử dụng loại kính này làm bàn ăn, làm hồ cá, làm tủ kiếng.
 
